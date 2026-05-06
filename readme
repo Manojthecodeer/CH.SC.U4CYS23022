@@ -1,0 +1,21 @@
+# Backend API Project
+
+## Setup
+npm install
+node index.js
+
+## APIs
+
+GET /api/data  
+POST /api/data  
+
+GET /users  
+POST /users  
+PUT /users/:id  
+DELETE /users/:id  
+
+## Sample POST Body
+{
+  "name": "Manoj",
+  "role": "Student"
+}
